@@ -1,0 +1,36 @@
+.about-section {
+    padding: 100px 0 100px;
+    background-color: $clr-Lightgray;
+}
+.about__content-wrapper {
+    @include Display($items: start, $justify: center, $gap:30px);
+    text-align: center; 
+}
+.about__title {
+    @include TextStyle($FW:900, $FS:20px, $LH:100%, $LS:0px, $CLR:$clr-white, $HCLR:$clr-white);
+    margin-bottom: 15px;
+    margin-top: 15px;
+    text-align: center;
+}
+.about__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white, $HCLR:$clr-white);
+    text-align: start;
+    width: 380px;
+}
+@media (max-width: 891px) {
+    .about-section {
+        width: 100%;
+    }
+    .about {
+        width: 100%;
+    }
+    .about__content-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+        gap: 80px;
+    }
+    .about__title-wrapper {
+        text-align: center;
+    }
+}

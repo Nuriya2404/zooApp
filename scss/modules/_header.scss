@@ -1,0 +1,82 @@
+.site-header {
+    padding: 26px 0;
+    background-color: $clr-gray;
+}
+.header {
+    @include Display($items: center, $justify: space-between, $gap:0px);
+    margin: 0 auto;
+    padding: 26px 100px;
+}
+.header__logo-link {
+    display: inline-block;
+}
+.navbar {
+    @include Display($items: center, $justify: space-between, $gap:83px);
+}
+.navbar__link {
+    @include TextStyle($FW:900, $FS:16px, $LH:100%, $LS:0px, $CLR:$clr-white, $HCLR:$clr-blue);
+    position: relative;
+    display: inline-block;
+    &:hover{
+        border-bottom: 1px solid $clr-white;
+    }
+}
+.header__switch {
+    position: relative;
+    display: inline-block;
+    width: 54px;
+    height: 30px;
+}
+.header__checkbox {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.header__slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: $clr-blue; 
+    transition: all 0.3s;
+    border-radius: 30px;
+
+    &::before {
+      content: "";
+      position: absolute;
+      height: 20px;
+      width: 20px;
+      left: 2px;
+      top: 4px;
+      background-color: $clr-black; 
+      transition: all 0.3s;
+      border-radius: 50%;
+    }
+}
+.header__menu{
+    display: none;
+}
+.header__checkbox:checked + .header__slider {
+      background-color: $clr-Lightgray; 
+    }
+
+    .header__checkbox:checked + .header__slider::before {
+      transform: translateX(24px); 
+  }
+@media (max-width: 1084px) {
+    .navbar {
+        display: none;
+    }
+    .header__menu{
+        display: block;
+    }
+    .header{
+        padding: 26px 50px;
+    }
+    .header__switch{
+        display: none;
+    }
+
+}

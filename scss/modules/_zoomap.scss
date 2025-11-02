@@ -1,0 +1,45 @@
+.zoomap-section {
+    padding: 100px 0 100px;
+    background-color: $clr-Lightgray; 
+    background-image: url("../../images/zoomap.png");
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: 1197px 496px;
+}
+.zoomap {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+}
+.zoomap__content-wrapper {
+    padding: 40px 44px 44px;
+    border-radius: 8px;
+    background-color: $clr-gray;
+}
+.zoomap__west-wrapper {
+    @include Display($items: center, $justify: space-between, $gap:20px);
+}
+.zoomap__subtitle {
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0px, $CLR:$clr-white, $HCLR:$clr-white);
+    margin-bottom: 7px;
+}
+.zoomap__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white, $HCLR:$clr-white);
+}
+.zoomap__bald{
+    margin-bottom: 5px;
+}
+.zoomap__subtext{
+    @include TextStyle($FW:500, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white, $HCLR:$clr-white);
+    margin-bottom: 5px;
+}
+.zoomap__title {
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0px, $CLR:$clr-white, $HCLR:$clr-white);
+    margin-bottom: 60px;
+}
+.zoomap__btn {
+    @include Display($items: center, $justify: space-between, $gap:5px);
+    @include BtnStyle($BC:$clr-blue, $P:12px 39px, $BTN_CLR:$clr-white);
+    margin-top: 35px;
+}

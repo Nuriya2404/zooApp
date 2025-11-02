@@ -1,0 +1,62 @@
+.payfeed-section {
+    padding: 100px 0 100px;
+    background-color: $clr-Lightgray;
+}
+.payfeed {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+}
+.payfeed__title {
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0px, $CLR:$clr-white, $HCLR:$clr-white);
+    margin-bottom: 30px;
+}
+.payfeed__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white, $HCLR:$clr-white);
+    margin-bottom: 92px;
+}
+.payfeed__content-wrapper {
+    @include Display($items: center, $justify: space-between, $gap:63px);
+    margin-bottom: 60px;
+}
+.payfeed__span {
+    border: 2px solid $clr-blue;
+    border-radius: 100%;
+    width: 245px;
+    height: 245px;
+    display: flex;             
+    flex-direction: column;    
+    justify-content: center;  
+    align-items: center;      
+    text-align: center;  
+}
+.payfeed__subtitle {
+    @include TextStyle($FW:900, $FS:20px, $LH:100%, $LS:0px, $CLR:$clr-white, $HCLR:$clr-white);
+    width: 136px;
+    margin-top: 18px;
+
+}
+.payfeed__btn {
+    @include BtnStyle($BC:$clr-blue, $P:18px 88px, $BTN_CLR:$clr-white);
+}
+@media (max-width: 975px) {
+    .payfeed {
+        padding: 100px 20px;
+    }
+    .payfeed-items {
+        flex-direction: column;
+    }
+    .payfeed-arrow {
+        width: 50px;
+        rotate: 90deg;
+    }
+}
+@media (max-width: 320px) {
+    .payfeed {
+        padding: 50px 10px;
+    }
+    .payfeed-text {
+        display: none;
+    }
+}
